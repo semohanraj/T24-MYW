@@ -1,0 +1,15 @@
+subscription_id = "REPLACE_WITH_TARGET_SUBSCRIPTION_ID"
+
+# Optional overrides; current deployment values are defaults in variables.tf:
+# resource_group_name    = "rg-stsvm-nonprod-apmw-001"
+# virtual_network_name   = "vnet-stsvm-nonprod-apmw-001"
+# subnet_name            = "snet-stsvms"
+# location               = "malaysiawest"
+# image_name             = "STS_OS_Template-gen2-image"
+# source_os_disk_id      = "/subscriptions/.../resourceGroups/.../providers/Microsoft.Compute/disks/STS_OS_Template"
+# vm_names               = ["T24STSW22AZVM07", "T24STSW22AZVM08"]
+# local_admin_username   = "localadmin"
+# domain_name            = "ewb.com"
+# domain_join_username   = "cloudadmin@ewb.com"
+
+# Passwords intentionally omitted. Terraform prompts for both sensitive variables.
