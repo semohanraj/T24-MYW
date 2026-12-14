@@ -9,7 +9,7 @@ subscription_id = "REPLACE_WITH_TARGET_SUBSCRIPTION_ID"
 # source_os_disk_id      = "/subscriptions/.../resourceGroups/.../providers/Microsoft.Compute/disks/STS_OS_Template"
 # vm_names               = ["T24STSW22AZVM07", "T24STSW22AZVM08"]
 # local_admin_username   = "localadmin"
-# domain_name            = "ewb.com"
-# domain_join_username   = "cloudadmin@ewb.com"
+# domain_name            = "hq.local.eastwestbanker.com"
+# domain_join_username   = "cloudadmin@hq.local.eastwestbanker.com"
 
 # Passwords intentionally omitted. Terraform prompts for both sensitive variables.
